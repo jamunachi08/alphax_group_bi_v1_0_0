@@ -1,0 +1,24 @@
+{
+  "doctype": "DocType",
+  "name": "AGB Template Account",
+  "module": "AlphaX Group BI",
+  "istable": 1,
+  "editable_grid": 1,
+  "field_order": [
+    "mapping_type",
+    "account",
+    "account_group",
+    "sign_factor",
+    "company_override",
+    "notes"
+  ],
+  "fields": [
+    {"fieldname": "mapping_type", "fieldtype": "Select", "label": "Mapping Type", "options": "Account\nAccount Group", "default": "Account", "reqd": 1, "in_list_view": 1},
+    {"fieldname": "account", "fieldtype": "Link", "label": "Account", "options": "Account", "in_list_view": 1},
+    {"fieldname": "account_group", "fieldtype": "Link", "label": "Account Group", "options": "Account", "in_list_view": 1},
+    {"fieldname": "sign_factor", "fieldtype": "Float", "label": "Sign Factor", "default": "1"},
+    {"fieldname": "company_override", "fieldtype": "Link", "label": "Company Override", "options": "Company"},
+    {"fieldname": "notes", "fieldtype": "Small Text", "label": "Notes"}
+  ],
+  "permissions": []
+}

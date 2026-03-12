@@ -1,0 +1,257 @@
+{
+  "rows": [
+    {
+      "row_key": "revenue",
+      "row_label": "Revenue",
+      "row_type": "Account",
+      "classification": "Revenue",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "spacer_1",
+      "row_label": "",
+      "row_type": "Spacer",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "cost_of_revenue_for_service_and_solutions",
+      "row_label": "Cost of revenue for service and solutions",
+      "row_type": "Account",
+      "classification": "Cost of revenue for service and solutions",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "total_employee_cost",
+      "row_label": "Total Employee Cost",
+      "row_type": "Account",
+      "classification": "Total Employee Cost",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "gross_income_gp",
+      "row_label": "Gross Income GP",
+      "row_type": "Formula",
+      "formula": "revenue - cost_of_revenue_for_service_and_solutions - total_employee_cost",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "spacer_2",
+      "row_label": "",
+      "row_type": "Spacer",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "administration_cost",
+      "row_label": "Administration Cost",
+      "row_type": "Heading",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "rent",
+      "row_label": "Rent",
+      "row_type": "Account",
+      "classification": "Rent",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "utilities",
+      "row_label": "Utilities",
+      "row_type": "Account",
+      "classification": "Utilities",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "hotels_accommodation_and_travel_expenses",
+      "row_label": "Hotels / Accommodation and Travel Expenses",
+      "row_type": "Account",
+      "classification": "Hotels / Accommodation and Travel Expenses",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "repairs_maintenance_and_other_services",
+      "row_label": "Repairs / Maintenance and other services",
+      "row_type": "Account",
+      "classification": "Repairs / Maintenance and other services",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "bank_charges",
+      "row_label": "Bank Charges",
+      "row_type": "Account",
+      "classification": "Bank Charges",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "government_related",
+      "row_label": "Government related",
+      "row_type": "Account",
+      "classification": "Government related",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "marketing_expenses",
+      "row_label": "Marketing Expenses",
+      "row_type": "Account",
+      "classification": "Marketing Expenses",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "subscriptions_server_hosting",
+      "row_label": "Subscriptions & Server Hosting",
+      "row_type": "Account",
+      "classification": "Subscriptions & Server Hosting",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "kitchen_stationary_computer_and_other_supplies",
+      "row_label": "Kitchen / Stationary / Computer and other supplies",
+      "row_type": "Account",
+      "classification": "Kitchen / Stationary / Computer and other supplies",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "total_administration_cost",
+      "row_label": "Total Administration Cost",
+      "row_type": "Formula",
+      "formula": "rent + utilities + hotels_accommodation_and_travel_expenses + repairs_maintenance_and_other_services + bank_charges + government_related + marketing_expenses + subscriptions_server_hosting + kitchen_stationary_computer_and_other_supplies",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "spacer_3",
+      "row_label": "",
+      "row_type": "Spacer",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "ga_professional_and_consultancy_services",
+      "row_label": "G&A Professional and Consultancy Services",
+      "row_type": "Heading",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "consultation_and_audit_fee",
+      "row_label": "Consultation and Audit Fee",
+      "row_type": "Account",
+      "classification": "Consultation and Audit Fee",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "management_fee",
+      "row_label": "Management Fee",
+      "row_type": "Account",
+      "classification": "Management Fee",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "total_g_and_a_professional_and_consultancy_services",
+      "row_label": "Total G&A Professional and Consultancy Services",
+      "row_type": "Formula",
+      "formula": "consultation_and_audit_fee + management_fee",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "spacer_4",
+      "row_label": "",
+      "row_type": "Spacer",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "ebitda",
+      "row_label": "EBITDA",
+      "row_type": "Formula",
+      "formula": "gross_income_gp - total_administration_cost - total_g_and_a_professional_and_consultancy_services",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "depreciation_and_amortization",
+      "row_label": "Depreciation And Amortization",
+      "row_type": "Account",
+      "classification": "Depreciation And Amortization",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "zakat_and_other_charges",
+      "row_label": "Zakat and Other Charges",
+      "row_type": "Account",
+      "classification": "Zakat and Other Charges",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "commission_for_lg",
+      "row_label": "Commission For LG",
+      "row_type": "Account",
+      "classification": "Commission For LG",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "finance_interest",
+      "row_label": "Finance Interest",
+      "row_type": "Account",
+      "classification": "Finance Interest",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "commission_for_financing",
+      "row_label": "Commission for Financing",
+      "row_type": "Account",
+      "classification": "Commission for Financing",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "bad_debt_expenses",
+      "row_label": "Bad debt Expenses",
+      "row_type": "Account",
+      "classification": "Bad debt Expenses",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "total_depreciation_zakat_and_finance_cost",
+      "row_label": "Total Depreciation / ZAKAT and Finance Cost",
+      "row_type": "Formula",
+      "formula": "depreciation_and_amortization + zakat_and_other_charges + commission_for_lg + finance_interest + commission_for_financing + bad_debt_expenses",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "total_cost",
+      "row_label": "Total Cost",
+      "row_type": "Formula",
+      "formula": "cost_of_revenue_for_service_and_solutions + total_employee_cost + total_administration_cost + total_g_and_a_professional_and_consultancy_services + total_depreciation_zakat_and_finance_cost",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "net_operating_income_before_allocation",
+      "row_label": "Net Operating Income ( before Allocation )",
+      "row_type": "Formula",
+      "formula": "revenue - total_cost",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "gmo_allocations",
+      "row_label": "GMO allocations",
+      "row_type": "Account",
+      "classification": "GMO allocations",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "sales_marketing_allocations",
+      "row_label": "Sales & Marketing allocations",
+      "row_type": "Account",
+      "classification": "Sales & Marketing allocations",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "allocation_cost",
+      "row_label": "Allocation Cost",
+      "row_type": "Formula",
+      "formula": "gmo_allocations + sales_marketing_allocations",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "net_income",
+      "row_label": "Net Income",
+      "row_type": "Formula",
+      "formula": "net_operating_income_before_allocation - allocation_cost",
+      "sign_factor": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[project]
+name = "alphax_group_bi"
+version = "1.0.0"
+description = "AlphaX Group BI for ERPNext / Frappe Cloud"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<17.0.0"
+erpnext = ">=15.0.0,<17.0.0"

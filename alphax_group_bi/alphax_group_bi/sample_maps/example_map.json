@@ -1,0 +1,708 @@
+{
+  "rows": [
+    {
+      "row_key": "revenue",
+      "row_label": "Revenue",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Revenue",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "31101024",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101007",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101013",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101002",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101010",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101009",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101017",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101020",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101005",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101016",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101023",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101028",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101027",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "31101029",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "spacer_1",
+      "row_label": "",
+      "row_type": "Spacer"
+    },
+    {
+      "row_key": "cost_of_revenue_for_service_and_solutions",
+      "row_label": "Cost of revenue for service and solutions",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Cost of revenue for service and solutions",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "41101025",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101015",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101005",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101013",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101022",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101011",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101008",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101004",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101019",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "41101020",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42106003",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "total_employee_cost",
+      "row_label": "Total Employee Cost",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Total Employee Cost",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42101001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42102001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42102003",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42102002",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101002",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101003",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101009",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101004",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101012",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42102005",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42102004",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42102006",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101015",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101014",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42102008",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101011",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101006",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "gross_income_gp",
+      "row_label": "Gross Income GP",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "revenue - cost_of_revenue_for_service_and_solutions - total_employee_cost"
+    },
+    {
+      "row_key": "spacer_2",
+      "row_label": "",
+      "row_type": "Spacer"
+    },
+    {
+      "row_key": "administration_cost",
+      "row_label": "Administration Cost",
+      "row_type": "Heading",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "rent",
+      "row_label": "Rent",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Rent",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42203007",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42203001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42203009",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42203008",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42203010",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "utilities",
+      "row_label": "Utilities",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Utilities",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42204001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42204005",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42204003",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42204002",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "hotels_accommodation_and_travel_expenses",
+      "row_label": "Hotels / Accommodation and Travel Expenses",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Hotels / Accommodation and Travel Expenses",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42104001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42203004",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42104004",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42203005",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42105001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42104003",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "repairs_maintenance_and_other_services",
+      "row_label": "Repairs / Maintenance and other services",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Repairs / Maintenance and other services",
+      "accounts": []
+    },
+    {
+      "row_key": "bank_charges",
+      "row_label": "Bank Charges",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Bank Charges",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42301001",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "government_related",
+      "row_label": "Government related",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Government related",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42205004",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42205002",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "marketing_expenses",
+      "row_label": "Marketing Expenses",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Marketing Expenses",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42106004",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42106005",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42106001",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "subscriptions_server_hosting",
+      "row_label": "Subscriptions & Server Hosting",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Subscriptions & Server Hosting",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42208002",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42208005",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "kitchen_stationary_computer_and_other_supplies",
+      "row_label": "Kitchen / Stationary / Computer and other supplies",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Kitchen / Stationary / Computer and other supplies",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42207001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42204006",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42103001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42103003",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42208001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42204004",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "total_administration_cost",
+      "row_label": "Total Administration Cost",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "rent + utilities + hotels_accommodation_and_travel_expenses + repairs_maintenance_and_other_services + bank_charges + government_related + marketing_expenses + subscriptions_server_hosting + kitchen_stationary_computer_and_other_supplies"
+    },
+    {
+      "row_key": "spacer_3",
+      "row_label": "",
+      "row_type": "Spacer"
+    },
+    {
+      "row_key": "g_a_professional_and_consultancy_services",
+      "row_label": "G&A Professional and Consultancy Services",
+      "row_type": "Heading",
+      "sign_factor": 1
+    },
+    {
+      "row_key": "consultation_and_audit_fee",
+      "row_label": "Consultation and Audit Fee",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Consultation and Audit Fee",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42208004",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42101008",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "management_fee",
+      "row_label": "Management Fee",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Management Fee",
+      "accounts": []
+    },
+    {
+      "row_key": "total_g_a_professional_and_consultancy_services",
+      "row_label": "Total G&A Professional and Consultancy Services",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "consultation_and_audit_fee + management_fee"
+    },
+    {
+      "row_key": "spacer_4",
+      "row_label": "",
+      "row_type": "Spacer"
+    },
+    {
+      "row_key": "ebitda",
+      "row_label": "EBITDA",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "gross_income_gp - total_administration_cost - total_g_a_professional_and_consultancy_services"
+    },
+    {
+      "row_key": "depreciation_and_amortization",
+      "row_label": "Depreciation And Amortization",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Depreciation And Amortization",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42210003",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42210001",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42210005",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42210002",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "zakat_and_other_charges",
+      "row_label": "Zakat and Other Charges",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Zakat and Other Charges",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "43101001",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "commission_for_lg",
+      "row_label": "Commission For LG",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Commission For LG",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42301003",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "finance_interest",
+      "row_label": "Finance Interest",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Finance Interest",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42301004",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "commission_for_financing",
+      "row_label": "Commission for Financing",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Commission for Financing",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42301005",
+          "sign_factor": 1
+        },
+        {
+          "mapping_type": "Account",
+          "account": "42301005",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "bad_debt_expenses",
+      "row_label": "Bad debt Expenses",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Bad debt Expenses",
+      "accounts": [
+        {
+          "mapping_type": "Account",
+          "account": "42208006",
+          "sign_factor": 1
+        }
+      ]
+    },
+    {
+      "row_key": "total_depreciation_zakat_and_finance_cost",
+      "row_label": "Total Depreciation / ZAKAT and Finance Cost",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "depreciation_and_amortization + zakat_and_other_charges + commission_for_lg + finance_interest + commission_for_financing + bad_debt_expenses"
+    },
+    {
+      "row_key": "total_cost",
+      "row_label": "Total Cost",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "cost_of_revenue_for_service_and_solutions + total_employee_cost + total_administration_cost + total_g_a_professional_and_consultancy_services + total_depreciation_zakat_and_finance_cost"
+    },
+    {
+      "row_key": "net_operating_income_before_allocation",
+      "row_label": "Net Operating Income ( before Allocation )",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "revenue - total_cost"
+    },
+    {
+      "row_key": "gmo_allocations",
+      "row_label": "GMO allocations",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "GMO allocations",
+      "accounts": []
+    },
+    {
+      "row_key": "sales_marketing_allocations",
+      "row_label": "Sales & Marketing allocations",
+      "row_type": "Account",
+      "sign_factor": 1,
+      "classification": "Sales & Marketing allocations",
+      "accounts": []
+    },
+    {
+      "row_key": "allocation_cost",
+      "row_label": "Allocation Cost",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "gmo_allocations + sales_marketing_allocations"
+    },
+    {
+      "row_key": "net_income",
+      "row_label": "Net Income",
+      "row_type": "Formula",
+      "sign_factor": 1,
+      "formula": "net_operating_income_before_allocation - allocation_cost"
+    }
+  ]
+}

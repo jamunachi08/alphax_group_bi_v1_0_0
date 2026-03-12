@@ -1,0 +1,130 @@
+{
+  "doctype": "DocType",
+  "name": "AGB Template Row",
+  "module": "AlphaX Group BI",
+  "custom": 0,
+  "istable": 1,
+  "issingle": 0,
+  "quick_entry": 0,
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "row_key",
+    "row_label",
+    "row_label_ar",
+    "row_type",
+    "classification",
+    "account",
+    "account_group",
+    "accounts",
+    "company_override",
+    "sign_factor",
+    "formula",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "row_key",
+      "fieldtype": "Data",
+      "label": "Row Key",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "row_label",
+      "fieldtype": "Data",
+      "label": "Row Label",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "row_label_ar",
+      "fieldtype": "Data",
+      "label": "Arabic Label"
+    },
+    {
+      "fieldname": "row_type",
+      "fieldtype": "Select",
+      "label": "Row Type",
+      "options": "Heading\nAccount\nFormula\nTotal\nSpacer",
+      "default": "Account",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "classification",
+      "fieldtype": "Data",
+      "label": "Classification"
+    },
+    {
+      "fieldname": "account",
+      "fieldtype": "Link",
+      "label": "Primary Account",
+      "options": "Account"
+    },
+    {
+      "fieldname": "account_group",
+      "fieldtype": "Link",
+      "label": "Primary Account Group",
+      "options": "Account"
+    },
+    {
+      "fieldname": "accounts",
+      "fieldtype": "Table",
+      "label": "Additional Accounts / Groups",
+      "options": "AGB Template Account"
+    },
+    {
+      "fieldname": "company_override",
+      "fieldtype": "Link",
+      "label": "Company Override",
+      "options": "Company"
+    },
+    {
+      "fieldname": "sign_factor",
+      "fieldtype": "Float",
+      "label": "Sign Factor",
+      "default": "1"
+    },
+    {
+      "fieldname": "formula",
+      "fieldtype": "Data",
+      "label": "Formula"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Small Text",
+      "label": "Notes"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "share": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1
+    },
+    {
+      "role": "Accounts Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1
+    },
+    {
+      "role": "Accounts User",
+      "read": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "doctype": "DocType",
+  "name": "AGB Template Account",
+  "module": "AlphaX Group BI",
+  "custom": 0,
+  "istable": 1,
+  "issingle": 0,
+  "quick_entry": 0,
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "mapping_type",
+    "account",
+    "account_group",
+    "company_override",
+    "sign_factor",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "mapping_type",
+      "fieldtype": "Select",
+      "label": "Mapping Type",
+      "options": "Account\nAccount Group",
+      "default": "Account",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "account",
+      "fieldtype": "Link",
+      "label": "Account",
+      "options": "Account",
+      "depends_on": "eval:doc.mapping_type==='Account'",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "account_group",
+      "fieldtype": "Link",
+      "label": "Account Group",
+      "options": "Account",
+      "depends_on": "eval:doc.mapping_type==='Account Group'",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "company_override",
+      "fieldtype": "Link",
+      "label": "Company Override",
+      "options": "Company"
+    },
+    {
+      "fieldname": "sign_factor",
+      "fieldtype": "Float",
+      "label": "Sign Factor",
+      "default": "1"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Data",
+      "label": "Notes"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "share": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1
+    },
+    {
+      "role": "Accounts Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1
+    },
+    {
+      "role": "Accounts User",
+      "read": 1,
+      "print": 1,
+      "email": 1,
+      "export": 1
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "doctype": "Page",
+  "name": "group-bi-board",
+  "module": "AlphaX Group BI",
+  "title": "Group BI Board",
+  "icon": "octicon octicon-graph",
+  "type": "page",
+  "standard": "Yes"
+}
